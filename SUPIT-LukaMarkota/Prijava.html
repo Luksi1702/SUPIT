@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUPIT</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./components/links.js"></script>
+  </head>
+  <body>
+    <!-- Login form -->
+    <form id="login-form" class="login-container">
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button type="submit" id="login-btn">Login</button>
+    </form>
+    <div
+      id="successMsg"
+      class="popup"
+      style="display: none; background-color: lightgreen"
+    >
+      Uspjesna prijava
+    </div>
+    <div
+      id="failure-message"
+      class="popup"
+      style="display: none; background-color: lightcoral"
+    ></div>
+  </body>
+</html>
